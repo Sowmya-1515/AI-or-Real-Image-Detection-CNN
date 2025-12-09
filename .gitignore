@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Data and image files
+data/
+datasets/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+
+# Model weights
+*.h5
+*.pt
+*.pth
+checkpoints/
+models/
+
+# Jupyter
+.ipynb_checkpoints/
+
