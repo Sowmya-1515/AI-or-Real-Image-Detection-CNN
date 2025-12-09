@@ -8,13 +8,14 @@ __pycache__/
 # macOS
 .DS_Store
 
-# Data and image files
+# Data and images (prevent uploading dataset!)
 data/
 datasets/
 *.jpg
 *.jpeg
 *.png
 *.bmp
+*.tif
 
 # Model weights
 *.h5
@@ -22,7 +23,11 @@ datasets/
 *.pth
 checkpoints/
 models/
+runs/
 
 # Jupyter
 .ipynb_checkpoints/
 
+# Logs and temp files
+*.log
+*.tmp
